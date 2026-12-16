@@ -7,4 +7,13 @@
 
 
 
+# EJERCICIO 3. PANTALLAS. captura del menú Taller en el menú de aplicaciones; de la lista con las tres reparaciones; del formulario de REP-001; y del aviso al guardar sin cliente
+
+
+
+
+
+
+
+
 
